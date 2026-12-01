@@ -1,16 +1,16 @@
 
 
-[![senli1073](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/senli1073)
+[![ChristianLangridge](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/ChristianLangridge)
 
-He is currently a Fellow in the Department of Earth and Planetary Sciences (EPS) at Harvard University.
+I am currently a PhD student working between the School of Engineering and Material Sciences (SEMS) at QMUL and the Laboratory of Molecular Cell Biology (LMCB) at UCL and The Alan Turing Institute.
 
 #### Contact
 
-Email: user[at]fas.harvard.edu
+Email: zcbtcl9[at]ucl.ac.uk 
 
 #### Education
-M.E., Computer Science and Technology, China University of Mining and Technology, 2022—2025.\
-B.E., Data Science and Big Data Technology, China University of Mining and Technology, 2018—2022.
+PhD, Computational Biology and Deep Learning, London Interdisciplinary Doctoral Programme between Queen Mary University of London, University College London and The Alan Turing Institute, 2025—2029.\
+MSci, Genetics, University College London, 2021—2025.
 
 #### Research Interests
-Machine Learning for Seismology; Foundation Model; Observational Seismology; Microseismic Monitoring
+Deep Learning for Developmental Biology, Multi-omics data integration, Gene Regulatory Networks, Neurobiology, Mechanistic Interpretability, Causal Inference. 
