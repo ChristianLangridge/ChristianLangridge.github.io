@@ -1,12 +1,10 @@
+#### Short-talks
 
-- Outstanding Graduate Award (CUMT), 2025.
+- Crick Summer PhD Symposium (June 2026)
+- Crick Computational Biology Symposium (September 2026)
+- Institute of the Physics of Living Systems (IPLS at UCL) (November 2026)
 
-- National Scholarship for Graduate Students (Ministry of Education, China), 2024.
 
-- First-Prize Graduate Academic Scholarship (CUMT), 2023 & 2024.
+#### Hackathons
 
-- Outstanding Undergraduate Thesis Award (Jiangsu, China), 2022.
-
-- First-Prize Corporate Scholarship (CUMT), 2020.
-
-- First-Prize Undergraduate Academic Scholarship (CUMT), 2019.
+- Crick Data Challenge 2026 (Spatial Transcriptomics/Proteomics )

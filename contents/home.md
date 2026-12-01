@@ -1,6 +1,6 @@
 
 
-[![ChristianLangridge](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/ChristianLangridge)
+[![ChristianLangridge](https://img.shields.io/badge/senli1073-github-green?logo=github)](https://github.com/ChristianLangridge)
 
 I am currently a PhD student working between the School of Engineering and Material Sciences (SEMS) at QMUL and the Laboratory of Molecular Cell Biology (LMCB) at UCL and The Alan Turing Institute.
 
