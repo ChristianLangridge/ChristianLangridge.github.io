@@ -1,118 +1,84 @@
+# Christian Langridge
 
+**PhD Researcher in Computational Biology & Deep Learning · Taekwondo Athlete**
 
-![Github Forks](https://img.shields.io/github/forks/senli1073/academic-homepage-template?style=flat)
-![Github Stars](https://img.shields.io/github/stars/senli1073/academic-homepage-template?style=flat)
-![License](https://img.shields.io/github/license/senli1073/academic-homepage-template)
-![Last Commit](https://img.shields.io/github/last-commit/senli1073/academic-homepage-template)
+[![Website](https://img.shields.io/badge/website-christianlangridge.github.io-blue)](https://christianlangridge.github.io/)
+[![GitHub](https://img.shields.io/badge/github-ChristianLangridge-green?logo=github)](https://github.com/ChristianLangridge)
+[![Email](https://img.shields.io/badge/email-zcbtcl9%40ucl.ac.uk-red?logo=maildotru&logoColor=white)](mailto:zcbtcl9@ucl.ac.uk)
 
-# A simple Github Pages template for personal academic websites.
+---
 
-> ⚠️ SECURITY NOTICE (2026-06)
-> 
-> Older versions of this template include a polyfill.io dependency
-> which may cause malicious popups.
->
-> Please update to the latest version immediately.
+## 👋 About Me
 
-## Preview
-[![Screenshot of the Website](https://raw.githubusercontent.com/senli1073/academic-homepage-template/main/screenshot_full.png)](https://senli1073.github.io/)
+I'm a PhD student on the London Interdisciplinary Doctoral Programme, working between the School of Engineering and Materials Science (SEMS) at Queen Mary University of London, the Laboratory for Molecular Cell Biology (LMCB) at University College London, and The Alan Turing Institute.
 
+I build deep learning methods to understand how biological systems develop and regulate themselves. Outside the lab, I compete in taekwondo.
 
-## Introduction
+---
 
-This personal academic website template is based on [startbootstrap](https://github.com/StartBootstrap/startbootstrap-new-age).
+## 💼 Professional
 
-The template is designed to integrate Markdown files as content input.  There's no need to compile the webpage before deployment.  Upon loading, the Markdown files are automatically parsed and embedded into the page.
+### Education
 
-The homepage sections and navigation bar are configured in `contents/config.yml`. Each section loads its body from a matching Markdown file in `contents/`, such as `contents/publications.md`.
+| Degree | Field | Institution | Years |
+|---|---|---|---|
+| PhD | Computational Biology and Deep Learning | QMUL · UCL · The Alan Turing Institute (LIDo) | 2025 – 2029 |
+| MSci | Genetics | University College London | 2021 – 2025 |
 
-The top background supports multiple images. Add images under `static/assets/background/`, list them in `contents/config.yml`, and the page will pick a random first image on refresh before rotating through the list.
+### Skills
 
-This template supports LaTeX formula input. You can use `$...$` and `\(...\)` as delimiters for inline-math, or use `$$...$$` and `\[...\]` as delimiters for display-math. Macros such as `\ref{...}`, `\eqref{...}`, and `\begin{equation}...\end{equation}` are also supported. See [MathJax](https://docs.mathjax.org/en/latest/index.html) for more details.
+<!-- TODO: edit to match your toolkit -->
+- **Languages:** Python, R, Bash
+- **Machine learning:** PyTorch, scikit-learn
+- **Bioinformatics:** single-cell & spatial omics analysis, multi-omics integration
 
-:milky_way: Demo: https://senli1073.github.io/
+---
 
+## 🔬 Research
 
-## Getting Start
-### 1. Fork this repository
-The repository name should be `<username>.github.io`, which will also be your website's URL.
+### Interests
 
+- Deep learning for developmental biology
+- Multi-omics data integration
+- Gene regulatory networks
+- Neurobiology
+- Mechanistic interpretability
+- Causal inference
 
-### 2. Edit page content
+### Talks
 
-(1) Go to the folder where you want to store your project, and clone the new repository:
-```
-git clone https://github.com/<username>/<username>.github.io.git
-```
-The directory structure is as follows:
+- Crick Summer PhD Symposium (June 2026)
+- Crick Computational Biology Symposium (September 2026)
+- Institute for the Physics of Living Systems, UCL (November 2026)
 
-```.
-.
-├── contents
-└── static
-    ├── assets
-    │   ├── background
-    │   └── img
-    ├── css
-    └── js
-```
+### Hackathons
 
-(2) Modify the content of each section, which corresponds to `contents/*.md`.
+- Crick Data Challenge 2026 (spatial transcriptomics / proteomics)
 
-(3) Adjust the title, copyright information, background images, footer links, navigation, and sections in `contents/config.yml`.
+### Publications
 
-Example section configuration:
+In the works. Check back soon!
 
-```yaml
-sections:
-  - id: home
-    nav: HOME
-    title: User Name&ensp;|&ensp;姓名
-    href: '#page-top'
-  - id: publications
-    nav: PUBLICATIONS
-    title: PUBLICATIONS
-    icon: bi-file-text-fill
-  - id: awards
-    nav: AWARDS
-    title: AWARDS
-    icon: bi-award-fill
-```
+---
 
-For each section, `id` maps to `contents/<id>.md`, `nav` sets the navigation text, `title` sets the section heading, and `icon` is an optional [Bootstrap Icons](https://icons.getbootstrap.com/) class. If `href` is omitted, the navigation link defaults to `#<id>`.
+## 🥋 Taekwondo
 
-Example background configuration:
+<!-- TODO: fill in your details -->
+- **Grade:** _e.g. 2nd Dan black belt_
+- **Style / Federation:** _e.g. WT (Olympic-style) / ITF_
+- **Club:** _your club or university team_
+- **Competition highlights:**
+  - _Event, year: result_
+  - _Event, year: result_
 
-```yaml
-backgrounds:
-  - static/assets/background/background_0.jpeg
-  - static/assets/background/background_1.png
-background-interval-ms: 7000
-background-overlay: 0.52
-```
+The discipline, resilience and focus I've built on the mat shape how I approach research.
 
-(4) Replace background images in `static/assets/background/` and replace the profile photo in `static/assets/img/`.
+---
 
-(5) Push it: 
-```
-git commit -am 'init'
-git push
-```
+## 🌐 About This Site
 
-### 3. Setup
-(1) Under your repository name, click `Settings`.
+This repository hosts my personal website, served with GitHub Pages at **https://christianlangridge.github.io/**.
 
-(2) In the "Code and automation" section of the sidebar, click `Pages`.
+Page content lives in Markdown files under [`contents/`](contents/) and is configured in [`contents/config.yml`](contents/config.yml). There's no build step: pushing to `main` deploys the site.
 
-(3) Under "Build and deployment", under "Source", select Deploy from a branch. Then, use the branch dropdown menu and select a publishing source.
-
-### 4. Enjoy
-
-Fire up a browser and go to `https://<username>.github.io`
-
-> Note that it can take up to 10 minutes for changes to your site to publish after you push the changes to GitHub.
-
-
-## License
-
-Copyright Sen Li, 2023-2025. Licensed under an MIT license. You can copy and mess with this template.
+The site is built on the [academic-homepage-template](https://github.com/senli1073/academic-homepage-template) by Sen Li (MIT License), which is based on [Start Bootstrap New Age](https://github.com/StartBootstrap/startbootstrap-new-age).
