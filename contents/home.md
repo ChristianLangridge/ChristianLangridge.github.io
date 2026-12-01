@@ -6,7 +6,7 @@ I am currently a PhD student working between the School of Engineering and Mater
 
 #### Contact
 
-Email: zcbtcl9[at]ucl.ac.uk 
+Email: zcbtcl9@ucl.ac.uk 
 
 #### Education
 PhD, Computational Biology and Deep Learning, London Interdisciplinary Doctoral Programme between Queen Mary University of London, University College London and The Alan Turing Institute, 2025—2029.\
