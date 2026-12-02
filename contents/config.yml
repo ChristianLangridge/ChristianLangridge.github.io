@@ -1,4 +1,4 @@
-title: User Name's Homepage
+title: Christian Langridge's Homepage
 page-top-title: Computational Biology / Deep Learning 
 top-section-bg-text: Christian Langridge
 backgrounds:
@@ -6,7 +6,7 @@ backgrounds:
   - static/assets/background/background_1.jpeg
 background-interval-ms: 7000
 background-overlay: 0.52
-copyright-text: '&copy; Christian Langridge 2026-. All Rights Reserved.'
+copyright-text: '&copy; Christian Langridge 2026. All Rights Reserved.'
 github-link:
   text: Github
   href: https://github.com/ChristianLangridge
