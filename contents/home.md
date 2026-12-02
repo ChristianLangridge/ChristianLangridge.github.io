@@ -7,8 +7,16 @@ I am currently a PhD student working between the School of Engineering and Mater
 Email: zcbtcl9@ucl.ac.uk 
 
 #### Education
-PhD, Computational Biology and Deep Learning, London Interdisciplinary Doctoral Programme between Queen Mary University of London, University College London and The Alan Turing Institute, 2025—2029.\
-MSci, Genetics, University College London, 2021—2025.
+| Degree | Field | Institution | Years |
+|---|---|---|---|
+| PhD | Computational Biology and Deep Learning | QMUL · UCL · The Alan Turing Institute (LIDo) | 2025 – 2029 |
+| MSci | Genetics | University College London | 2021 – 2025 |
 
 #### Research Interests
 Deep Learning for Developmental Biology, Multi-omics data integration, Gene Regulatory Networks, Neurobiology, Mechanistic Interpretability, Causal Inference. 
+
+### Skills
+- **Languages:** Python, R, Bash
+- **Infrastructure:** Git, SLURM, Grid Engine
+- **Machine learning:** PyTorch, scikit-learn, XGBoost, SHAP 
+- **Bioinformatics:** single-cell & spatial omics analysis, spatial omics integration
