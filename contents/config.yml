@@ -1,6 +1,6 @@
 title: Christian Langridge's Homepage
 page-top-title: Personal website 
-top-section-bg-text: About
+top-section-bg-text: Christian Langridge
 backgrounds:
   - static/assets/background/background_0.jpeg
   - static/assets/background/background_1.jpeg
@@ -16,7 +16,7 @@ license-link:
 sections:
   - id: home
     nav: HOME
-    title: Christian Langridge
+    title: About
     href: '#page-top' # Default to '#<id>' if not specified
   - id: publications
     nav: PUBLICATIONS
