@@ -6,7 +6,7 @@ I'm British-American, grew up in San Francisco, now living in London.
 
 I'm currently a PhD researcher working between the School of Engineering and Material Sciences (SEMS) at QMUL and the Laboratory of Molecular Cell Biology (LMCB) at UCL and The Alan Turing Institute. 
 
-I also collaborate in research as part of the 2026/27 inaugural cohort of the [Unaite Fellowship for AI in Biology](https://fellowship.unaite.fr/partners) based in Paris, sponsored by Singular VC. 
+I also collaborate in research as part of the 2026/27 inaugural cohort of the [Unaite Fellowship for AI in Biology](https://fellowship.unaite.fr/program) based in Paris, sponsored by Singular VC. 
 
 
 
