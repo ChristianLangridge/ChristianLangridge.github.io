@@ -9,7 +9,7 @@ I'm currently a PhD researcher working between the School of Engineering and Mat
 
 #### Contact
 
-Email: zcbtcl9@ucl.ac.uk 
+[![Email](https://img.shields.io/badge/Email-contact-red?logo=maildotru&logoColor=white)](#email:a3UuY2EubGN1QDlsY3RiY3o=) [![LinkedIn](https://img.shields.io/badge/Christian_Langridge-LinkedIn-0A66C2?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUuMyIgY3k9IjUuMyIgcj0iMi4xIi8%2BPHJlY3QgeD0iMy41IiB5PSI5IiB3aWR0aD0iMy42IiBoZWlnaHQ9IjExLjUiLz48cGF0aCBkPSJNOS41IDloMy40djEuNmMuNS0uOSAxLjctMS45IDMuNi0xLjkgMy42IDAgNC4zIDIuNCA0LjMgNS41djYuM2gtMy42di01LjZjMC0xLjMgMC0zLTEuOS0zcy0yLjEgMS40LTIuMSAyLjl2NS43SDkuNXoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/christian-langridge-0491a8245/)
 
 #### Education
 | Degree | Field | Institution | Years |
