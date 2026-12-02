@@ -1,6 +1,3 @@
-## Taekwondo
-
-
 - **Grade:** 3rd Dan black belt
 - **Style / Federation:** WT (Olympic-style)
 - **Club:** Badr Academy based in Harlesden, London
