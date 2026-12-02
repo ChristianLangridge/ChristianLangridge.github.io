@@ -324,6 +324,27 @@ function loadMarkdownSection(name) {
         .catch(error => console.log(error));
 }
 
+// Obfuscated email links: markdown links of the form "#email:<base64>", where
+// the base64 decodes to the address reversed. The plain address never appears
+// in the page source or the DOM; it is assembled only when the link is clicked.
+function bindObfuscatedEmailLinks() {
+    document.addEventListener('click', (event) => {
+        const link = event.target.closest('a[href^="#email:"]');
+        if (!link) {
+            return;
+        }
+
+        event.preventDefault();
+        try {
+            const encoded = link.getAttribute('href').slice('#email:'.length);
+            const address = atob(encoded).split('').reverse().join('');
+            window.location.href = 'mailto:' + address;
+        } catch {
+            console.log('Invalid obfuscated email link');
+        }
+    });
+}
+
 function markSiteReady() {
     document.body.classList.remove('site-loading');
     document.body.classList.add('site-ready');
@@ -331,6 +352,7 @@ function markSiteReady() {
 
 window.addEventListener('DOMContentLoaded', event => {
     marked.use({ mangle: false, headerIds: false });
+    bindObfuscatedEmailLinks();
 
     loadConfig()
         .then((yml) => {
