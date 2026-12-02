@@ -3,8 +3,8 @@
 - **Club:** Badr Academy based in Harlesden, London
 - **2026 Competition highlights:**
   - **British National Championships senior -80kg: Gold**
-  - Luxembourg Open 2026: 5th
-  - British Open 2026: 5th
+  - Luxembourg Open 2026 senior -80kg: 5th
+  - British Open 2026 senior -80kg: 5th
 
 #### Here are some photos from my fights over the years! 
 
