@@ -1,6 +1,6 @@
 - **Grade:** 3rd Dan black belt
 - **Style / Federation:** WT (Olympic-style)
-- **Club:** Badr Academy based in Harlesden, London
+- **Club:** Badr Academy based in Oval, South London
 - **2026 Competition highlights:**
   - **British National Championships senior -80kg: Gold**
   - Luxembourg Open 2026 senior -80kg: 5th
