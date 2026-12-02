@@ -265,7 +265,9 @@ section .main-body th:last-child {
 #avatar {
     position: relative;
     float: right;
-    margin: min(-65px, max(-100px, calc(-1*100vw/12))) 1.5rem 1.5rem 2rem;
+    /* top: pulled further into the banner; right: negative, so the photo sits
+       into the container's 3rem side padding; left: gap from wrapped text. */
+    margin: min(-90px, max(-160px, calc(-1*100vw/8))) -1.5rem 1.5rem 3rem;
     z-index: 9000;
 }
 
