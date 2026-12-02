@@ -12,7 +12,9 @@
 
 I'm a PhD student on the London Interdisciplinary Doctoral Programme, working between the School of Engineering and Materials Science (SEMS) at Queen Mary University of London, the Laboratory for Molecular Cell Biology (LMCB) at University College London, and The Alan Turing Institute.
 
-I build deep learning methods to understand the developmental neurobiology of data generated from human neuroepithelial organoids grown in the lab. My research goals are to build AI tools that help researchers get more from their data, generate insights informing subsequent experiemntat and ultimately help generate organoids that are more representative of what happens in-vivo. Outside the lab, I compete internationally in Olympic-style taekwondo. My goal is to complete my PhD and qualify for the Brisbane 2032 Olympics. 
+I build deep learning methods to understand the developmental neurobiology of data generated from human neuroepithelial organoids grown in the lab. My research goals are to build AI tools that help researchers get more from their data, generate insights informing subsequent experiemntat and ultimately help generate organoids that are more representative of what happens in-vivo. 
+
+Outside the lab, I compete internationally in Olympic-style taekwondo. My goal is to complete my PhD and qualify for the Brisbane 2032 Olympics. 
 
 ---
 
