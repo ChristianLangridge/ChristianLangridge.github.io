@@ -237,7 +237,7 @@ section .main-body {
 }
 
 #avatar img {
-    width: min(180px, max(130px, calc(100vw / 6)));
+    width: min(260px, max(180px, calc(100vw / 5)));
     height: auto;
     box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
 }

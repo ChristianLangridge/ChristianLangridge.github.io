@@ -26,3 +26,7 @@ sections:
     nav: AWARDS
     title: AWARDS
     icon: bi-award-fill
+  - id: fight
+    nav: FIGHTING
+    title: FIGHTING
+    icon: bi-trophy-fill   # optional; any Bootstrap Icons class

@@ -1,3 +1,3 @@
 #### Published
 
-In the works!
+In the works, check back soon!
