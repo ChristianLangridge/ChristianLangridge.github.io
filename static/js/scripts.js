@@ -335,12 +335,36 @@ function bindObfuscatedEmailLinks() {
         }
 
         event.preventDefault();
+        let address;
         try {
             const encoded = link.getAttribute('href').slice('#email:'.length);
-            const address = atob(encoded).split('').reverse().join('');
-            window.location.href = 'mailto:' + address;
+            address = atob(encoded).split('').reverse().join('');
         } catch {
             console.log('Invalid obfuscated email link');
+            return;
+        }
+
+        // Many visitors have no mail app registered for mailto:, so rather than
+        // relying on it, reveal the address as a normal mailto link next to the
+        // badge and copy it to the clipboard.
+        let revealed = link.nextElementSibling;
+        if (!revealed || !revealed.classList.contains('revealed-email')) {
+            revealed = document.createElement('span');
+            revealed.className = 'revealed-email';
+            const mailto = document.createElement('a');
+            mailto.href = 'mailto:' + address;
+            mailto.textContent = address;
+            const note = document.createElement('small');
+            note.className = 'revealed-email-note';
+            revealed.append(mailto, note);
+            link.after(revealed);
+        }
+
+        const note = revealed.querySelector('.revealed-email-note');
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(address)
+                .then(() => { note.textContent = ' (copied)'; })
+                .catch(() => { note.textContent = ''; });
         }
     });
 }

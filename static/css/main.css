@@ -216,6 +216,15 @@ section .main-body th:last-child {
     }
 }
 
+.revealed-email {
+    margin: 0 0.75rem 0 0.5rem;
+    white-space: nowrap;
+}
+
+.revealed-email-note {
+    color: #6c757d;
+}
+
 /* Content column: 80% of the viewport on large screens (10% whitespace
    each side), capped at 1200px for readability on very wide screens.
    Bootstrap's own caps are 960/1140/1320px at lg/xl/xxl. */
