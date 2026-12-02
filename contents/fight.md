@@ -1,15 +1,13 @@
 ## Taekwondo
 
-<!-- TODO: fill in your details -->
-- **Grade:** _e.g. 1st Dan black belt_
-- **Style / Federation:** _e.g. WT (Olympic-style) / ITF_
+
+- **Grade:** 3rd Dan black belt
+- **Style / Federation:** WT (Olympic-style)
 - **Club:** Badr Academy based in Harlesden, London
 - **2026 Competition highlights:**
-  - _British National Championships senior -80kg: Gold_
-  - _Luxembourg Open 2026: 5th_
-  - _British Open 2026: 5th_
-
-I believe my commitment to high-level combat sport allows me to be hard-working, analytical and decisive in my research and professional career. 
+  - **British National Championships senior -80kg: Gold**
+  - Luxembourg Open 2026: 5th
+  - British Open 2026: 5th
 
 #### Here are some photos from my fights over the years! 
 
@@ -24,5 +22,7 @@ I believe my commitment to high-level combat sport allows me to be hard-working,
   <img src="static/assets/fight/IMG_3917.JPG" alt="Fight photo" loading="lazy">
   <img src="static/assets/fight/IMG_5764.jpeg" alt="Fight photo" loading="lazy">
   <img src="static/assets/fight/chat_edit_image_20260426_091308.jpeg" alt="Fight photo" loading="lazy">
+  <img src="static/assets/fight/195A8410.jpeg" alt="Fight photo" loading="lazy">
+  <img src="static/assets/fight/54741198622_b18f31bca8_o.jpg" alt="Fight photo" loading="lazy">
 </div>
 
