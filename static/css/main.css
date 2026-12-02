@@ -183,6 +183,39 @@ section .main-body {
     text-align: justify;
 }
 
+section .main-body table {
+    width: 100%;
+    margin: 0.5rem 0 1.5rem;
+    border-collapse: collapse;
+    font-size: 1.1rem;
+    line-height: 1.6rem;
+    text-align: left;
+}
+
+section .main-body th,
+section .main-body td {
+    padding: 0.6rem 1rem 0.6rem 0;
+    vertical-align: top;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+section .main-body th {
+    font-weight: 500;
+    border-bottom: 2px solid var(--h-title-color);
+}
+
+section .main-body td:last-child,
+section .main-body th:last-child {
+    white-space: nowrap;
+    padding-right: 0;
+}
+
+@media (max-width: 575px) {
+    section .main-body table {
+        font-size: 0.95rem;
+    }
+}
+
 /* Content column: 80% of the viewport on large screens (10% whitespace
    each side), capped at 1200px for readability on very wide screens.
    Bootstrap's own caps are 960/1140/1320px at lg/xl/xxl. */

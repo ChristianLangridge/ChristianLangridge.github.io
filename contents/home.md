@@ -7,7 +7,7 @@ I am currently a PhD student working between the School of Engineering and Mater
 Email: zcbtcl9@ucl.ac.uk 
 
 #### Education
-| Degree | Institution | Years |
+| Degree | Field | Institution | Years |
 |---|---|---|---|
 | PhD | Comp. Biology and Deep Learning | QMUL · UCL · Alan Turing Institute (LIDo) | 2025 – 2029 |
 | MSci | Genetics | UCL | 2021 – 2025 |
