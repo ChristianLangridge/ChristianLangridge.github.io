@@ -4,7 +4,7 @@ Hey, my name is Christian!
 
 I'm British-American, grew up in San Francisco, now living in London. 
 
-I am currently a PhD student working between the School of Engineering and Material Sciences (SEMS) at QMUL and the Laboratory of Molecular Cell Biology (LMCB) at UCL and The Alan Turing Institute.
+I'm currently a PhD researcher working between the School of Engineering and Material Sciences (SEMS) at QMUL and the Laboratory of Molecular Cell Biology (LMCB) at UCL and The Alan Turing Institute.
 
 
 #### Contact
