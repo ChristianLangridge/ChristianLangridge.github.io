@@ -281,7 +281,7 @@ section .main-body th:last-child {
 }
 
 #avatar img {
-    width: min(520px, max(360px, calc(100vw * 2 / 5)));
+    width: min(300px, max(240px, calc(100vw / 4)));
     height: auto;
     box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
 }
@@ -296,7 +296,7 @@ section .main-body th:last-child {
     }
 
     #avatar img {
-        width: min(100%, 420px);
+        width: min(60%, 240px);
     }
 }
 
